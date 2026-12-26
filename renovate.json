@@ -1,1 +1,10 @@
-{"extends":["github>Robben-Media/renovate-config"]}
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Copy of the Robben-Media/renovate-config preset. That repository is private, so Renovate cannot read it from a public one. No PR opens until a person ticks it on the Dependency Dashboard. Never auto-merge.",
+  "extends": ["config:recommended"],
+  "dependencyDashboard": true,
+  "dependencyDashboardApproval": true,
+  "dependencyDashboardTitle": "Dependency Dashboard (updates available — tick to open a PR)",
+  "ignoreUnstable": true,
+  "labels": ["renovate"]
+}
